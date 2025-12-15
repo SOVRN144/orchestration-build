@@ -22,6 +22,6 @@ jobs:
           results_format: sarif
           publish_results: false
       - name: Upload SARIF results to GitHub Security
-        uses: github/codeql-action/upload-sarif@4e94bd11f71e507f7f87df81788dff88d1dacbfb
+        uses: github/codeql-action/upload-sarif@1b168cd39490f61582a9beae412bb7057a6b2c4e
         with:
           sarif_file: results.sarif
